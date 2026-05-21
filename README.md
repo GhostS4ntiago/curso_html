@@ -71,3 +71,182 @@ Generalmente contiene información de contacto, derechos de autor o redes social
 
 ---
 
+# Estructura de Texto en HTML
+
+HTML permite organizar y dar significado al contenido de una página web mediante diferentes etiquetas de texto.  
+Estas etiquetas ayudan a crear títulos, párrafos, listas, citas, fragmentos de código y mucho más.
+
+---
+
+## Jerarquía de Encabezados
+
+### Descripción
+Los encabezados en HTML permiten organizar la información según su importancia.  
+Existen 6 niveles de encabezados:
+
+- `<h1>` → Título principal
+- `<h2>` → Subtítulos
+- `<h3>` → Subtemas
+- `<h4>` a `<h6>` → Temas secundarios
+
+Los encabezados ayudan a mejorar la lectura y la estructura de una página web.
+
+### Ejemplo
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Jerarquía de Encabezados</title>
+</head>
+<body>
+
+    <h1>Título Principal</h1>
+    <h2>Subtítulo</h2>
+    <h3>Subtema</h3>
+    <h4>Detalle</h4>
+    <h5>Información Extra</h5>
+    <h6>Nota Final</h6>
+
+</body>
+</html>
+```
+
+---
+
+# Párrafos y Énfasis
+
+## Descripción
+Los párrafos se crean con la etiqueta `<p>` y sirven para escribir textos.
+
+Etiquetas de énfasis:
+- `<strong>` → Texto importante en negrita
+- `<em>` → Texto en cursiva
+- `<mark>` → Texto resaltado
+- `<small>` → Texto pequeño
+
+Estas etiquetas ayudan a resaltar información importante dentro del contenido.
+
+### Ejemplo
+```html
+<p>La comida peruana es muy reconocida.</p>
+
+<p>
+    El <strong>pollo a la brasa</strong> es uno de los platos más famosos.
+</p>
+
+<p>
+    Es una comida muy <em>deliciosa</em>.
+</p>
+
+<p>
+    El ingrediente principal es el <mark>pollo</mark>.
+</p>
+
+<p>
+    <small>Receta tradicional peruana.</small>
+</p>
+```
+
+---
+
+# Listas
+
+## Descripción
+Las listas permiten organizar información de manera ordenada.
+
+Tipos de listas:
+- `<ul>` → Lista desordenada
+- `<ol>` → Lista ordenada
+- `<li>` → Elementos de lista
+
+Son útiles para mostrar ingredientes, pasos o características.
+
+### Ejemplo
+```html
+<h2>Ingredientes</h2>
+
+<ul>
+    <li>Pollo</li>
+    <li>Papas</li>
+    <li>Arroz</li>
+</ul>
+
+<h2>Preparación</h2>
+
+<ol>
+    <li>Lavar los ingredientes</li>
+    <li>Cocinar el pollo</li>
+    <li>Servir caliente</li>
+</ol>
+```
+
+---
+
+# Citas y Referencias
+
+## Descripción
+Las citas permiten mostrar frases importantes o referencias.
+
+Etiquetas:
+- `<blockquote>` → Cita larga
+- `<q>` → Cita corta
+
+### Ejemplo
+```html
+<blockquote>
+    "La cocina es el corazón del hogar."
+</blockquote>
+
+<p>
+    El chef comentó:
+    <q>La comida peruana es una de las mejores del mundo.</q>
+</p>
+```
+
+---
+
+# Código y Texto Técnico
+
+## Descripción
+HTML permite mostrar código usando etiquetas especiales.
+
+Etiquetas:
+- `<code>` → Fragmentos de código
+- `<pre>` → Conserva espacios y saltos
+
+### Ejemplo
+```html
+<pre>
+<code>
+body{
+    background-color: lightyellow;
+}
+</code>
+</pre>
+```
+
+---
+
+# Líneas y Saltos
+
+## Descripción
+Estas etiquetas ayudan a ordenar visualmente el contenido.
+
+Etiquetas:
+- `<br>` → Salto de línea
+- `<hr>` → Línea horizontal
+
+### Ejemplo
+```html
+<p>
+    Nombre: Yosef <br>
+    Curso: Diseño Web
+</p>
+
+<hr>
+
+<p>Fin del contenido.</p>
+```
+
+---
