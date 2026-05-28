@@ -240,7 +240,7 @@ Etiquetas:
 ### Ejemplo
 ```html
 <p>
-    Nombre: Yosef <br>
+    Nombre: Santiago <br>
     Curso: Diseño Web
 </p>
 
@@ -249,4 +249,15 @@ Etiquetas:
 <p>Fin del contenido.</p>
 ```
 
----
+# CSS (cascading style sheet)
+cascada de hojas de estilo, es el documento  que nos permite darle estilo a nuestros elementos, posicionar , escalar , color y trancisiones.
+## nameras de aplicar css a nuestro documento html
+### 1. en linea
+esta manera de aplicarse css es haciendo uso de los atributos de un elemento en este caso en especial usando el atributo `style`
+```html
+<p style="color:pink:size:23px">este es el texto</p>
+```
+> [!TIP] en el caso de los embebidos y los de archivos externos hay que entender sobre selectores: son la manera como yo identifico un elemento dentreo de un documento html,selector por etiqueta, id y clase, en el diseño web se recomienda solo usar los selectores tipo clase.
+### 2. embebidos
+este tipo de aplicar estilo nos permite hacer uso de la etiqueta `style` para poder estilar nuestros elementos, por convencion esta etiqueta al ser de configuracion se debe usar en el `head`
+### 3. archivo externo
