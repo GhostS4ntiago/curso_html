@@ -1,0 +1,51 @@
+/*selectores basicos*/
+/*Por etiqueta*/
+p{
+    color: blue; /*esta propiedad es para darle color al contenido*/
+}
+ /*por clase (reutilizable)*/
+ .boton{
+    background: red ;
+ }
+ /*por atributo*/
+ input[type="text"]{
+    color: brown;
+ }
+ /*combinado: hijo directo*/
+ nav > a{
+    text-decoration: none; /*propiedad para quitar el subrrayado de las etiquetas a* */
+ }
+
+ /* modelo de caja*/ 
+ div{
+    background: pink;
+
+    width: 100px;  /*ancho del elemento*/
+    height: 80px;  /*alto del elemento*/
+    
+    /* se usa para el espacio que debe tener el contenido dentro de la caja*/
+    padding-top: 5px;
+    padding-left: 10px;
+    /*padding:5px; esto le dara 5 pixeles a los 4 lados del padding */
+
+    border-radius: 10px; /*esquinas redondeadas*/
+    border: 2px solid black; /**/
+
+    margin-top: 20px;
+ }
+
+ /*COLORES , FUENTES Y TEXTO*/
+ .color-hexa{
+    color: #a86232;
+ }
+ .color-rgb{
+    color:rgb(100,0,70); /*cada color se relaciona posicionalmente alas letras y sus valores van del 0-255*/
+ }
+ .color-trans{
+    color: rgba(red, green, blue, alpha)
+ }
+ /*Fuentes*/
+ .fuente-estilizada{
+     font-family: 'Segoe UI',Verdana, sans-serif ;
+
+ }
