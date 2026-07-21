@@ -263,5 +263,5 @@ este tipo de aplicar estilo nos permite hacer uso de la etiqueta `style` para po
 ### 3. archivo externo
  es la manera corre ta y mas usada para aplkicar estilo dentro de un documento`html`, para asociar un archivo externo lo tenemos que hacer en nuestra etiqueta de configuracion `head`, haciendo uso de la etiqueta `link` atravez de su atributo `href`, en este atributo le indicamos la ruta de este archivo que se debe asociar.
 
-> [!TIP] **Observacion:** una ruta absoluta es la ruta completa del archivo ejm: C:\Users\WILLIAN\OneDrive\Documentos\curso_html, y una ruta relativa es la direccion actual del proyecto ejm:'./'
+> [!TIP] **Observacion:** una ruta absoluta es la ruta completa del archivo   y una ruta relativa es la direccion actual del proyecto 
 
